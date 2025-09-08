@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="header">
+   <div class="portfolio-container">
+    <ul class="navlist">
+        <li><a href="#header" class="active" >Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Service</a></li>
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    
+    <div class="left-container">
+        <div class="icons">
+            <a href="https://github.com/Naman767"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/naman-vishnoi/"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://leetcode.com/u/NamanVishnoi/"><i class="fa-solid fa-code"></i></a>
+            <a href="mailto:namanvishnoi23@gmail.com"><i class="fa-regular fa-envelope"></i></a>
+            
+        </div>
+        <div class="content">
+            <p class="intro">Hi! I Am <span>Naman Vishnoi</span></p>
+            <h1>Java Developer.</h1>
+            <p class="detail">Passionate about Software Engineer with expertise in Java, I’m ready to join a team, work on meaningful projects, and continuously improve my technical abilities, I will learn new skills and best practices from experienced teammates, while contributing to organizational growth.</p>    
+            <div class="btn-container">
+                <button onclick="document.location='mailto:namanvishnoi23@gmail.com'">Hire Me</button>
+                <button onclick="document.location='https://github.com/Naman767?tab=repositories'">View Projects</button>
+            </div>
+        </div>
+    </div>
+    <div class="right-container"></div>
+    <div class="design">
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+</div>
+<!------------about------------>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="Image/2 (2).png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hi, I'm Naman Vishnoi B.Tech (CSE) graduate at Bharat Institute of Technology, Meerut (2021–2025). Passionate Java developer with strong intrest in building Java based WEb/App applications.
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links"onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links"onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                       <ul>
+                        <li><span>JAVA + Spring-Boot</span><br>Designing Web/App interfaces</li>
+                        <li><span>Web Development</span><br>Web App Development.</li>
+                       </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                       <ul>
+                        <li><span>2025 - Current</span><br>JAVA DEVELOPER - Fresher.</li>
+                        <li><span>Develop Java Spring Boot Projects</span><br>Build java Spring Boot projects with database integration and gain Hand on experience in real world projects.</li>
+                       </ul>
+                    </div>
+                     <div class="tab-contents" id="education">
+                       <ul>
+                        <li><span>2021-2025</span><br>B.Tech at Computer Science from BIT Meerut</li>
+                       </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+    <!-------Services-------->
+    <div id="services">
+        <div class="container">
+             <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>A Web Designer is responsible for creating the look, layout, and overall visual appearance of a website. Their role is to ensure that the website is attractive, user-friendly, and aligned with the brand’s identity.</p>
+                    <a href="https://en.wikipedia.org/wiki/Web_design">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>App Design</h2>
+                    <p>App Design is the process of creating the visual layout, user experience (UX), and user interface (UI) of a mobile or desktop application. The goal of app design is to make apps not only visually appealing but also intuitive, easy to use, and functional.</p>
+                    <a href="https://en.wikipedia.org/wiki/Mobile_app_development">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<!----------Work------------>
+
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="Image/ExpenseImage.jpg"width="80" height="400">
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>A Spring Boot–based backend application designed to help users manage their personal income and expenses. It provides RESTful APIs for adding, updating, retrieving, and deleting financial records, along with category management and summary reports. <br> Socre-Code Here </p>
+                        <a href="https://github.com/Naman767/Expense-Tracker/tree/my-new-branch"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <!-- <div class="work">
+                    <img src="Image/Android.jpg" width="80" height="400">
+                     <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>The app connects you to the talented people around the world.
+                            Downolad it from play store.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div> -->
+                <div class="work">
+                    <img src="Image/chatapplicationimage.png" width="80" height="400">
+                     <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>This project is a real-time chat application built using Spring Boot and WebSocket. It allows users to send and receive messages instantly in a chat room without needing to refresh the page. <br>Sorce-Code Here</p>
+                        <a href="https://github.com/Naman767/Real-Time-Chat/tree/my-new-branch"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See More</a>
+        </div>
+    </div>
+    <!----Contact----->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <div class="social-icons">
+                        <a href="mailto:namanvishnoi23@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://github.com/Naman767"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/naman-vishnoi/"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="contact-right"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script>
+
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link")
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab")
+            }
+            event.currentTarget.classList.add("active-link")
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+</body>
+</html>
